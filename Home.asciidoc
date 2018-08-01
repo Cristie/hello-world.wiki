@@ -1,1 +1,3 @@
 Welcome to the https://github.com/Cristie/hello-world[hello-world] Wiki.
+
+https://guides.github.com/activities/hello-world/[Hello World]
